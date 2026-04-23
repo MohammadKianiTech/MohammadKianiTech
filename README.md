@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 I'm Mohammad Kiani
-Senior Software Engineer & Technical Team Lead
+Senior Software Engineer
 Building Scalable Systems • Leading Engineering Teams • Full-Stack Expertise in Web & Mobile
 
 - 🌍 Based in Iran
